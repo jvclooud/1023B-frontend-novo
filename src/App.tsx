@@ -1,5 +1,5 @@
 import './App.css'
-import { use, useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 type ProdutoType = {
   _id: string;
   nome: string;
